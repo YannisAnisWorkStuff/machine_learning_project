@@ -1,0 +1,51 @@
+# -------------------------------
+# Python & Jupyter
+# -------------------------------
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+*.egg-info/
+.env
+.venv
+venv/
+env/
+*.DS_Store
+*.log
+
+# -------------------------------
+# IDE / Editor
+# -------------------------------
+.idea/
+.vscode/
+*.iml
+
+# -------------------------------
+# Data & Models
+# -------------------------------
+data/processed/
+data/interim/
+data/external/
+reports/models/
+*.pkl
+*.joblib
+*.h5
+*.pt
+*.csv~
+*.xlsx~
+
+# -------------------------------
+# Outputs / Reports
+# -------------------------------
+reports/figures/
+reports/metrics_summary.csv
+reports/model_comparison.csv
+
+# -------------------------------
+# OS / System
+# -------------------------------
+Thumbs.db
+.DS_Store
+desktop.ini
